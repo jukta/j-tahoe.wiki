@@ -1,6 +1,3 @@
-Syntax
-------
-
 ### Simple block
 
 - - -
