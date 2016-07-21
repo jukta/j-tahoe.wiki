@@ -1,8 +1,8 @@
 ### [About](https://github.com/jukta/j-tahoe/wiki/About)
-* Overview
-* Requirements
-* License
-* Support
+* [Overview](https://github.com/jukta/j-tahoe/wiki/About#overview)
+* [Requirements](https://github.com/jukta/j-tahoe/wiki/About#requirements)
+* [License](https://github.com/jukta/j-tahoe/wiki/About#license)
+* [Support](https://github.com/jukta/j-tahoe/wiki/About#support)
 
 ### Getting started
 * Installation
