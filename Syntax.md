@@ -143,7 +143,7 @@ the result of rendering childBlock:
       ${myvar}
     </sv:block>
 
-### for
+### For
 
 - - -
 
@@ -153,7 +153,7 @@ the result of rendering childBlock:
       </sv:for>
     </sv:block>
 
-### if
+### If
 
 - - -
 
@@ -163,7 +163,7 @@ the result of rendering childBlock:
       </sv:if>
     </sv:block>
 
-### set variable
+### Set variable
 
 - - -
 
@@ -171,3 +171,11 @@ the result of rendering childBlock:
       <sv:set name="myVar" value="hello" override="false"/>
     </sv:block>
 
+
+### Include
+
+- - -
+
+    <sv:block name="test">
+      --
+    </sv:block>
