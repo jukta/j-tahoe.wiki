@@ -9,7 +9,7 @@
 * Sample App
 
 ### Features
-* Syntax
+* [Syntax](https://github.com/jukta/j-tahoe/wiki/Syntax)
  * [Simple block](https://github.com/jukta/j-tahoe/wiki/Syntax#simple-block)
  * [Import](https://github.com/jukta/j-tahoe/wiki/Syntax#import)
  * [Inheritance with anonymous placeholder](https://github.com/jukta/j-tahoe/wiki/Syntax#inheritance-with-anonymous-placeholder)
