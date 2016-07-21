@@ -1,4 +1,4 @@
-![](http://ca0.ru/svg/jTahoe-logo-dark.svg)
+![](http://ca0.ru/svg/jTahoe_logo-dark.svg)
 
 
 Welcome to the j-tahoe wiki!
