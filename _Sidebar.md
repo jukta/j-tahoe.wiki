@@ -15,9 +15,9 @@
  * [Inheritance with anonymous placeholder](https://github.com/jukta/j-tahoe/wiki/Syntax#inheritance-with-anonymous-placeholder)
  * [Inheritance with named placeholder](https://github.com/jukta/j-tahoe/wiki/Syntax#inheritance-with-named-placeholder)
  * [Using parent](https://github.com/jukta/j-tahoe/wiki/Syntax#using-parent)
- * [For]
- * If
- * Set
+ * [For](https://github.com/jukta/j-tahoe/wiki/Syntax#for)
+ * [If](https://github.com/jukta/j-tahoe/wiki/Syntax#if)
+ * [Set](https://github.com/jukta/j-tahoe/wiki/Syntax#set-variable)
  * Include
 * API
  * 
