@@ -6,7 +6,7 @@
 * various additionally syntax constructions (for, if, set, ...)
 * native JS inserts and html tags
 * compilable blocks (fast rendering)
-* compilation on-the-fly support
+* compilation on-the-fly
 * standard expression language support
 * Spring Web integration
 
