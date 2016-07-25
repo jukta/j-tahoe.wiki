@@ -14,7 +14,7 @@ BlockFactory blockFactory = new RuntimeBlockFactory(new XmlBlockModelProvider("b
 
 blockFactory.create("test.MyBlock").body(new Attrs()).toHtml();
 ````
-all block under "blocks" folder are compliled and loaded by specific class loader
+all blocks under "blocks" folder are compliled and loaded by specific class loader
 
 ``` java
 blockFactory.getClassLoader();
