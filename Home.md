@@ -8,4 +8,4 @@ Welcome to the j-tahoe wiki!
 
 Related projects:
 * [Build with Maven](https://github.com/jukta/j-tahoe/wiki/Syntax)
-* [Integratyion with Spring web](https://github.com/jukta/j-tahoe/wiki/Syntax)
+* [Integration with Spring web](https://github.com/jukta/j-tahoe/wiki/Syntax)
