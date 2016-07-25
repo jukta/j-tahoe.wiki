@@ -9,6 +9,7 @@
 ## Requirements
 * Java 1.5 or higher
 * maven
-* 
+* Servlet API compatible application server
+
 ## License
 ## Support
