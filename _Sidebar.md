@@ -19,5 +19,5 @@
  * [If](https://github.com/jukta/j-tahoe/wiki/Syntax#if)
  * [Set](https://github.com/jukta/j-tahoe/wiki/Syntax#set-variable)
  * Include
-* API
+* [API] https://github.com/jukta/j-tahoe/wiki/API
  * 
