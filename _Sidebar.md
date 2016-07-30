@@ -6,7 +6,7 @@
 
 ### Getting started
 * [Installation] (https://github.com/jukta/j-tahoe/wiki/Installation)
-* Sample App
+* [Sample App] (https://github.com/jukta/j-tahoe/wiki/Simple-Application)
 
 ### Features
 * [Syntax (XML)](https://github.com/jukta/j-tahoe/wiki/Syntax)
