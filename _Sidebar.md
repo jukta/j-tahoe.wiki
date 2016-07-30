@@ -20,3 +20,4 @@
  * [Set](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#set-variable)
  * [Include](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#include)
 * [Core logic API] (https://github.com/jukta/j-tahoe/wiki/Core-logic-API)
+* [Spring Web integration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration)
