@@ -1,12 +1,16 @@
 ## Overview
+
+JTahoe is a powerfull object oriented engine for html templates. The main aim is ability to make big and extedable front-end projects with high reusability of html parts (blocks). JTahoe help to develop blocks in object-oriented manner.
+
+Main features:
 * fully object oriented template engine
 * transparent building blocks
 * simple embedding in any java application
-* ability to tranfer builded blocks between the applications
+* compilable blocks (fast rendering)
+* ability to reuse compiled blocks in different the applications
+* compilation on-the-fly
 * various additionally syntax constructions (for, if, set, ...)
 * native JS inserts and html tags
-* compilable blocks (fast rendering)
-* compilation on-the-fly
 * standard expression language support
 * Spring Web integration
 
