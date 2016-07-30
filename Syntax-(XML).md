@@ -29,7 +29,8 @@ The following example demonstrates how to use this block:
 
 - - -
 ```xml
-    <sv:import prefix="my" file="myfile"/>
+    <sv:root xmlns:th="http://jukta.com/tahoe/schema" 
+             xmlns:my="myfile">
 ```
 This tag helps to associate xml file with some prefix. Using this prefix the blocks specified in this file can be called as follows:
 ```xml
@@ -37,27 +38,27 @@ This tag helps to associate xml file with some prefix. Using this prefix the blo
 ```
 To call any block specified in the same file you should use prefix defined in root tag:
 ```xml
-    <sv:root xmlns:sv="http://sv-soft.net/common" pref="lc">
+    <th:root xmlns:th="http://jukta.com/tahoe/schema" xmlns:lc=".">
 ```
 ### Inheritance with anonymous placeholder
 
 - - -
 ```xml
-    <sv:root xmlns:sv="http://svsoft.net/tahoe/schema" pref="lc">
+    <th:root xmlns:th="http://jukta.com/tahoe/schema" xmlns:lc=".">
     
-      <sv:block name="parentBlock">
+      <th:block name="parentBlock">
         <div>
-          <sv:def/>
+          <th:def/>
         </div>
-      </sv:block>
+      </th:block>
     
-      <sv:block name="childBlock" parent="lc:parentBlock">
+      <th:block name="childBlock" parent="lc:parentBlock">
         <p>
             this text will be wrapped by div form parentBlock
         </p>
-      </sv:block>
+      </th:block>
     
-    </sv:root>
+    </th:root>
 ```
 Result of rendering “childBlock”
 ```html
