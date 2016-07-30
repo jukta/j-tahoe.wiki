@@ -5,8 +5,8 @@
 * [Support](https://github.com/jukta/j-tahoe/wiki/About#support)
 
 ### [Getting started] (https://github.com/jukta/j-tahoe/wiki/Getting-started)
-* [Installation] (https://github.com/jukta/j-tahoe/wiki/Installation)
-* [Sample App] (https://github.com/jukta/j-tahoe/wiki/Simple-Application)
+* [Installation] (https://github.com/jukta/j-tahoe/wiki/Getting-started#installation)
+* [Sample App] (https://github.com/jukta/j-tahoe/wiki/Getting-started#sample-app)
 
 ### Features
 * [Syntax (XML)](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML))
