@@ -21,3 +21,5 @@
  * [Include](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#include)
 * [Core logic API] (https://github.com/jukta/j-tahoe/wiki/Core-logic-API)
 * [Spring Web integration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration)
+ * [Basic Configuration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration#basic-configuration)
+ * [Data handlers configuration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration#data-handlers-configuration)
