@@ -72,28 +72,28 @@ Result of rendering “childBlock”
 
 - - -
 ```xml
-    <sv:root xmlns:sv="http://svsoft.net/tahoe/schema" pref="lc">
+    <th:root xmlns:th="http://jukta.com/tahoe/schema" xmlns:lc="." namespace="test">
     
-      <sv:block name="parentBlock">
+      <th:block name="parentBlock">
         <div>
-          <sv:def name="placeholder1"/>
+          <th:def name="placeholder1"/>
         </div>
-        <sv:def name="placeholder2"/>
-      </sv:block>
+        <th:def name="placeholder2"/>
+      </th:block>
     
-      <sv:block name="childBlock1" parent="lc:parentBlock">
-        <sv:def name="placeholder1">
+      <th:block name="childBlock1" parent="lc:parentBlock">
+        <th:def name="placeholder1">
           this is text to be placed to placeholder 1
-        </sv:def>
-      </sv:block>
+        </th:def>
+      </th:block>
     
-      <sv:block name="childBlock2" parent="lc:childBlock1">
-        <sv:def name="placeholder2">
+      <th:block name="childBlock2" parent="lc:childBlock1">
+        <th:def name="placeholder2">
           this is text to be placed to placeholder 2
-        </sv:def>
-      </sv:block>
+        </th:def>
+      </th:block>
     
-    </sv:root>
+    </th:root>
 ```
 Result of rendering "childBlock2"
 ```html
@@ -106,22 +106,22 @@ Result of rendering "childBlock2"
 
 - - -
 ```xml
-    <sv:root xmlns:sv="http://svsoft.net/tahoe/schema" pref="lc">
+    <th:root xmlns:th="http://jukta.com/tahoe/schema" xmlns:lc="." namespace="test">
     
-      <sv:block name="parentBlock">
+      <th:block name="parentBlock">
         <div>
-          <sv:def name="placeholder1">
+          <th:def name="placeholder1">
             some text inside parent
-          <sv:def/>
+          <th:def/>
         </div>
-      </sv:block>
+      </th:block>
     
-      <sv:block name="childBlock" parent="lc:parentBlock">
-        <sv:def name="placeholder1">
+      <th:block name="childBlock" parent="lc:parentBlock">
+        <th:def name="placeholder1">
             some text inside child
-            <sv:parent/>
-        </sv:def>
-      </sv:block>
+            <th:parent/>
+        </th:def>
+      </th:block>
     
     </sv:root>
 ```
@@ -132,51 +132,40 @@ the result of rendering childBlock:
       some text inside parent
     </div>
 ```
-### Include script
-
-- - -
-```xml
-    <sv:block name="test">
-      <sv:script>
-        attrs.myvar = "hello";
-      </sv:script>
-      ${myvar}
-    </sv:block>
-```
 ### For
 
 - - -
 ```xml
-    <sv:block name="test">
-      <sv:for var="i" in="${someObject}">
-        ${someObject[i]}
-      </sv:for>
-    </sv:block>
+    <th:block name="test">
+      <th:for var="i" in="${list}">
+        ${i}
+      </th:for>
+    </th:block>
 ```
 ### If
 
 - - -
 ```xml
-    <sv:block name="test">
-      <sv:if exp="${myVar == 'hello'}">
+    <th:block name="test">
+      <th:if exp="${myVar == 'hello'}">
         ...
-      </sv:if>
-    </sv:block>
+      </th:if>
+    </th:block>
 ```
 ### Set variable
 
 - - -
 ```xml
-    <sv:block name="test">
-      <sv:set name="myVar" value="hello" override="false"/>
-    </sv:block>
+    <th:block name="test">
+      <th:set name="myVar" value="hello" override="false"/>
+    </th:block>
 ```
 
 ### Include
 
 - - -
 ```xml
-    <sv:block name="test">
+    <th:block name="test">
       --
-    </sv:block>
+    </th:block>
 ```
