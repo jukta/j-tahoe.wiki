@@ -51,7 +51,8 @@ public class TestController {
 ...
 </th:block>
 ```
-configurate data handler bean in spring context (must implement com.jukta.jtahoe.DataHandlerProvider)
+configurate data handler bean in spring context
+must implement **com.jukta.jtahoe.DataHandlerProvider**
 ``` java
 <bean id="testDataHandler" class="test.TestDataHandler">
 ...
