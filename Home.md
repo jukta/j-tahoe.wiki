@@ -7,5 +7,5 @@ Welcome to the j-tahoe wiki!
 * [Spring Web integration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration)
 
 Related projects:
-* [Build with Maven](https://github.com/jukta/j-tahoe/wiki/Syntax)
-* [Integration with Spring web](https://github.com/jukta/j-tahoe/wiki/Syntax)
+* [Build with Maven] (https://github.com/jukta/j-tahoe/wiki/Syntax)
+* [Spring Web integration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration)
