@@ -5,7 +5,7 @@
 * [Support](https://github.com/jukta/j-tahoe/wiki/About#support)
 
 ### Getting started
-* Installation
+* [Installation] (https://github.com/jukta/j-tahoe/wiki/Installation)
 * Sample App
 
 ### Features
