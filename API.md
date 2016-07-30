@@ -20,7 +20,7 @@ all blocks under "blocks" folder are compliled and loaded by specific class load
 blockFactory.getClassLoader();
 ````
 
-### Data Handlers
+#### Data Handlers
 
 Data handler is data controller assigned to particular block. It helps to granulate data model for rendering big resusable blocks.
 
@@ -41,3 +41,4 @@ attrs.setDataHandlerProvider(new DataHandlerProvider() {
     }
 });
 ```
+
