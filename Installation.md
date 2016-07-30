@@ -1,9 +1,10 @@
+Maven dependency:
 
 ``` xml        
     <dependency>
         <groupId>com.jukta</groupId>
         <artifactId>j-tahoe</artifactId>
-        <version>1.0.0</version>
+        <version>**1.0.0**</version>
     </dependency>
 ```
 
