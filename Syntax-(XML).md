@@ -4,27 +4,26 @@
 
 file __myfile.xml__
 ```xml
-    <sv:root xmlns:sv="http://svsoft.net/tahoe/schema">
+    <th:root xmlns:th="http://svsoft.net/tahoe/schema" namespace="myfile">
     
-      <sv:block name="simple">
+      <th:block name="simple">
         <div>
           my text is ${my-text}
         </div>
-      </sv:block>
+      </th:block>
     
-    </sv:root>
+    </th:root>
 ```
 The following example demonstrates how to use this block:
 ```xml
-    <sv:root xmlns:sv="http://svsoft.net/tahoe/schema">
-    
-      <sv:import prefix="my" file="myfile"/>
-    
-      <sv:block name="simple1">
+    <th:root xmlns:th="http://svsoft.net/tahoe/schema"
+             xmlns:my="myfile">
+
+      <th:block name="simple1">
         <my:simple my-text="hello"/>
-      </sv:block>
+      </th:block>
     
-    </sv:root>
+    </th:root>
 ```
 ### Import
 
