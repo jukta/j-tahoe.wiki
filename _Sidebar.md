@@ -19,4 +19,4 @@
  * [If](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#if)
  * [Set](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#set-variable)
  * [Include](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#include)
-* [API] (https://github.com/jukta/j-tahoe/wiki/API)
+* [Core logic API] (https://github.com/jukta/j-tahoe/wiki/Core-logic-API)
