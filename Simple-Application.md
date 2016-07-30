@@ -13,5 +13,6 @@ save it under blocks/test.xml
 
 ``` java
 BlockFactory blockFactory = new RuntimeBlockFactory(new XmlBlockModelProvider("blocks"));
-String html = blockFactory.ceate("test.SimpleBlock").body(new Attrs().set("myVar", "hello")).toHtml();
+Attrs attrs = new Attrs().set("myVar", "hello");
+String html = blockFactory.ceate("test.SimpleBlock").body(attrs).toHtml();
 ```
