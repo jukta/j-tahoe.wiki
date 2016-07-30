@@ -18,6 +18,6 @@
  * [For](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#for)
  * [If](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#if)
  * [Set](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#set-variable)
- * Include
+ * [Include](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#include)
 * [API] (https://github.com/jukta/j-tahoe/wiki/API)
  * 
