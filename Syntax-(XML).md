@@ -44,7 +44,7 @@ To call any block specified in the same file you should use prefix defined in ro
 
 - - -
 ```xml
-    <th:root xmlns:th="http://jukta.com/tahoe/schema" xmlns:lc=".">
+    <th:root xmlns:th="http://jukta.com/tahoe/schema" xmlns:lc="." namespace="test">
     
       <th:block name="parentBlock">
         <div>
@@ -60,7 +60,7 @@ To call any block specified in the same file you should use prefix defined in ro
     
     </th:root>
 ```
-Result of rendering “childBlock”
+Result of rendering “test.childBlock”
 ```html
     <div>
       <p>
@@ -95,7 +95,7 @@ Result of rendering “childBlock”
     
     </th:root>
 ```
-Result of rendering "childBlock2"
+Result of rendering "test.childBlock2"
 ```html
     <div>
       this is text to be placed to placeholder 1
@@ -125,7 +125,7 @@ Result of rendering "childBlock2"
     
     </sv:root>
 ```
-the result of rendering childBlock:
+the result of rendering "test.childBlock":
 ```html
     <div>
       some text inside child
@@ -168,4 +168,23 @@ the result of rendering childBlock:
     <th:block name="test">
       --
     </th:block>
+```
+
+### Using tag + tagAttr
+
+- - -
+```xml
+    <th:root xmlns:th="http://jukta.com/tahoe/schema" xmlns:lc="." namespace="test">
+    
+      <th:block name="SomeBlock">
+        <th:tag name="!DOCTYPE">
+          <th:tagAttr name="html"/>
+        </th:tag>
+      </th:block>
+
+    </th:root>
+```
+Result of rendering "test.SomeBlock"
+```html
+    <!DOCTYPE html>
 ```
