@@ -22,6 +22,7 @@
  * [Using tag and tagAttr](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#using-tag--tagattr)
 
 * [Core logic API] (https://github.com/jukta/j-tahoe/wiki/Core-logic-API)
+* [Build with Maven] (https://github.com/jukta/j-tahoe/wiki/Build-with-Maven)
 * [Spring Web integration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration)
  * [Basic Configuration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration#basic-configuration)
  * [Data handlers configuration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration#data-handlers-configuration)
