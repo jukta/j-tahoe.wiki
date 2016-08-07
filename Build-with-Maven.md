@@ -1,0 +1,49 @@
+``` xml
+
+<project>
+    ...
+    <build>
+        <resources>
+            <resource>
+                <directory>block</directory>
+                <excludes>
+                    <exclude>**</exclude>
+                </excludes>
+            </resource>
+        </resources>
+        <plugins>
+            <plugin>
+                <groupId>com.jukta</groupId>
+                <artifactId>j-tahoe-maven</artifactId>
+                <version>1.0.0</version>
+                <executions>
+                    <execution>
+                        <id>code-gen</id>
+                        <phase>generate-sources</phase>
+                        <goals>
+                            <goal>code-gen</goal>
+                        </goals>
+                        <configuration>
+                            <blocksDir>${project.basedir}/blocks</blocksDir>
+                            <outputDir>${project.basedir}/gen/java</outputDir>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <artifactId>maven-clean-plugin</artifactId>
+                <version>2.5</version>
+                <configuration>
+                    <filesets>
+                        <fileset>
+                            <directory>${project.basedir}/gen/java</directory>
+                        </fileset>
+                    </filesets>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+    ...
+</project>
+
+```
