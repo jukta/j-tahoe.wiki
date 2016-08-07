@@ -19,6 +19,8 @@
  * [If](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#if)
  * [Set](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#set-variable)
  * [Include](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#include)
+ * [Using tag and tagattr](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#using-tag--tagattr)
+
 * [Core logic API] (https://github.com/jukta/j-tahoe/wiki/Core-logic-API)
 * [Spring Web integration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration)
  * [Basic Configuration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration#basic-configuration)
