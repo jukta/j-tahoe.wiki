@@ -29,7 +29,7 @@ The following example demonstrates how to use this block:
 
 - - -
 ```xml
-    <sv:root xmlns:th="http://jukta.com/tahoe/schema" 
+    <th:root xmlns:th="http://jukta.com/tahoe/schema" 
              xmlns:my="myfile">
 ```
 This tag helps to associate xml file with some prefix. Using this prefix the blocks specified in this file can be called as follows:
@@ -123,7 +123,7 @@ Result of rendering "test.childBlock2"
         </th:def>
       </th:block>
     
-    </sv:root>
+    </th:root>
 ```
 the result of rendering "test.childBlock":
 ```html
