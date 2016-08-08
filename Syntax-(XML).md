@@ -153,17 +153,25 @@ the result of rendering "test.childBlock":
     </th:block>
 ```
 ### Set variable
-
+*override* parameter allows to override existing variable.
+Default visibility scope - local block
 - - -
 ```xml
     <th:block name="test">
       <th:set name="myVar" value="hello" override="false"/>
     </th:block>
 ```
+*GLOBAL* visibility scope - all blocks
+- - -
+```xml
+    <th:block name="test">
+      <th:set name="myVar" value="hello" visibility="GLOBAL" override="false"/>
+    </th:block>
+```
 
 ### Set block reference
 
-Allow to set block reference as variable. 
+Allows to set block reference as variable. 
 - - -
 ```xml
     <th:block name="test">
@@ -184,7 +192,7 @@ Reference to the block test with *test2* content will be saved in *varName* vari
 Thus reference could be used into *Include* tag, see below.
 
 ### Include
-Allow to include block by reference. *varName* variable should be set with a block reference.
+Allows to include block by reference. *varName* variable should be set with a block reference.
 - - -
 ```xml
     <th:block name="test3">
