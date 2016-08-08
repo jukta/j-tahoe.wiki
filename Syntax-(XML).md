@@ -180,14 +180,14 @@ Allow to set block reference as variable.
         </th:set>
     </th:block>
 ```
-Reference to the block test with test2 content will be saved in varName variable.
-Thus reference could be used into Include tag, see below.
+Reference to the block test with *test2* content will be saved in *varName* variable.
+Thus reference could be used into *Include* tag, see below.
 
 ### Include
-Allow to include block by reference. varName variable should be set with a block reference.
+Allow to include block by reference. *varName* variable should be set with a block reference.
 - - -
 ```xml
-    <th:block name="test">
+    <th:block name="test3">
       <th:include ref="${varName}"/>
     </th:block>
 ```
