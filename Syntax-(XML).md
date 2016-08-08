@@ -161,12 +161,34 @@ the result of rendering "test.childBlock":
     </th:block>
 ```
 
-### Include
+### Set block reference
 
+Allow to set block reference as variable. 
 - - -
 ```xml
     <th:block name="test">
-      --
+        <th:def>
+            test
+        </th:def>
+    </th:block>
+
+    <th:block name="test2">
+        <th:set name="varName">
+            <lc:test>
+               test2
+            </lc:test>
+        </th:set>
+    </th:block>
+```
+Reference to the block test with test2 content will be saved in varName variable.
+Thus reference could be used into Include tag, see below.
+
+### Include
+Allow to include block by reference. varName variable should be set with a block reference.
+- - -
+```xml
+    <th:block name="test">
+      <th:include ref="${varName}"/>
     </th:block>
 ```
 
