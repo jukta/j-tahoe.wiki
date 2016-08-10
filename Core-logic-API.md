@@ -8,6 +8,7 @@ blockFactory.create("test.MyBlock").body(new Attrs()).toHtml();
 see [compilation blocks with Maven] (https://github.com/jukta/j-tahoe/wiki)
 
 ### Compile and instantiate blocks at runtime
+JDK tools.jar library required in classpath (should be used JDK instead of JRE as runtime)
 
 ``` java
 BlockFactory blockFactory = new RuntimeBlockFactory(new XmlBlockModelProvider("blocks"));
