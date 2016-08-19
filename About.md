@@ -23,3 +23,4 @@ Main features:
 ## License
 **JTahoe** is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
 ## Support
+Project support email: jtahoe@jukta.com
