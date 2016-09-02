@@ -169,7 +169,7 @@ Default visibility scope - local block
     </th:block>
 ```
 ### Unset variable
-Allow to unset LOCAL or GLOBAL variable
+Allow to unset LOCAL or GLOBAL variable.
 Default visibility scope - unset local block variable
 - - -
 ```xml
