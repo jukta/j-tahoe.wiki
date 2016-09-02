@@ -168,6 +168,22 @@ Default visibility scope - local block
       <th:set name="myVar" value="hello" visibility="GLOBAL" override="false"/>
     </th:block>
 ```
+### Unset variable
+Allow to unset LOCAL or GLOBAL variable
+Default visibility scope - unset local block variable
+- - -
+```xml
+    <th:block name="test">
+      <th:unset name="myVar"/>
+    </th:block>
+```
+*GLOBAL* visibility scope - unset global variable for the all blocks
+- - -
+```xml
+    <th:block name="test">
+      <th:unset name="myVar" visibility="GLOBAL"/>
+    </th:block>
+```
 
 ### Set block reference
 
