@@ -18,6 +18,7 @@
  * [For](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#for)
  * [If](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#if)
  * [Set](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#set-variable)
+ * [Unset](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#unset-variable)
  * [Include](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#include)
  * [Using tag and tagAttr](https://github.com/jukta/j-tahoe/wiki/Syntax-(XML)#using-tag--tagattr)
 
