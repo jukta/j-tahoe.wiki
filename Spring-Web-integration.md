@@ -59,7 +59,7 @@ must implement **com.jukta.jtahoe.DataHandler**
 ```
 ### Async Data handlers
 
-It is possible to configure asynchronous data handling, in this case data handlers collects data for blocks in separate threads:
+It is possible to configure asynchronous data handling, in this case data handlers collect data for blocks in parallel in separate threads. It helps to decrease rendering time when many resources calls required to collect data for rendering:
 
 ``` java
 <bean id="executor" class="org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor">
