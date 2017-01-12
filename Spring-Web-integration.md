@@ -57,6 +57,19 @@ must implement **com.jukta.jtahoe.DataHandler**
 ...
 </bean>
 ```
+### Async Data handlers
 
+It is possible to configure asynchronous data handling, in this case data handlers collects data for blocks in separate threads:
 
+``` java
+<bean id="executor" class="org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor">
+    <property name="corePoolSize" value="5" />
+    <property name="maxPoolSize" value="10" />
+    <property name="WaitForTasksToCompleteOnShutdown" value="true" />
+</bean>
+
+<bean id="viewResolver" class="com.jukta.jtahoe.springmvc.JTahoeRuntimeViewResolver">
+    <property name="executor" ref="executor"/>
+</bean>
+```
 
