@@ -81,7 +81,7 @@ public class TestDataHandler implements DataHandler {
 
     @Override
     public Attrs getData(Attrs attrs) {
-        return attrs.set("b", "hello from data handler");
+        ...
     }
 
     @Override
