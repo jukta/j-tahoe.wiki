@@ -3,14 +3,6 @@
 <project>
     ...
     <build>
-        <resources>
-            <resource>
-                <directory>block</directory>
-                <excludes>
-                    <exclude>**</exclude>
-                </excludes>
-            </resource>
-        </resources>
         <plugins>
             <plugin>
                 <groupId>com.jukta</groupId>
