@@ -27,3 +27,4 @@
 * [Spring Web integration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration)
  * [Basic Configuration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration#basic-configuration)
  * [Data handlers configuration] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration#data-handlers-configuration)
+* [Async data handlers] (https://github.com/jukta/j-tahoe/wiki/Spring-Web-integration#async-data-handlers)
