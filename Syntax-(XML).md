@@ -4,7 +4,7 @@
 
 file __myfile.xml__
 ```xml
-    <th:root xmlns:th="http://svsoft.net/tahoe/schema" namespace="myfile">
+    <th:root xmlns:th="http://jukta.com/tahoe/schema" namespace="myfile">
     
       <th:block name="simple">
         <div>
@@ -16,7 +16,7 @@ file __myfile.xml__
 ```
 The following example demonstrates how to use this block:
 ```xml
-    <th:root xmlns:th="http://svsoft.net/tahoe/schema"
+    <th:root xmlns:th="http://jukta.com/tahoe/schema"
              xmlns:my="myfile">
 
       <th:block name="simple1">
