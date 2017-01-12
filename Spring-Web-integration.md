@@ -62,7 +62,8 @@ must implement **com.jukta.jtahoe.DataHandler**
 It is possible to configure asynchronous data handling, in this case data handlers collect data for blocks in parallel in separate threads. It helps to decrease rendering time when many resources calls required to collect data for rendering:
 
 ``` java
-<bean id="executor" class="org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor">
+<bean id="executor" 
+      class="org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor">
     <property name="corePoolSize" value="5" />
     <property name="maxPoolSize" value="10" />
     <property name="WaitForTasksToCompleteOnShutdown" value="true" />
