@@ -8,10 +8,9 @@ blockFactory.create("test.MyBlock").body(new Attrs()).toHtml();
 see [compilation blocks with Maven] (https://github.com/jukta/j-tahoe/wiki)
 
 ### Compile and instantiate blocks at runtime
-JDK tools.jar library required in classpath (should be used JDK instead of JRE as runtime)
 
 ``` java
-BlockFactory blockFactory = new RuntimeBlockFactory(new XmlBlockModelProvider("blocks"));
+BlockFactory blockFactory = new RuntimeBlockFactory(new XthBlockModelProvider());
 
 blockFactory.create("test.MyBlock").body(new Attrs()).toHtml();
 ````
@@ -37,8 +36,9 @@ Data handler is data controller assigned to particular block. It helps to granul
 Attrs attrs = new Attrs();
 attrs.setDataHandlerProvider(new DataHandlerProvider() {
     @Override
-    public Attrs getData(String dataHandler, Attrs attrs) {
-        return attrs.set("var", "Hello World!!!");
+    public void getData(String dataHandler, Attrs attrs, Block.Callback callback) {
+        attrs.set("var", "Hello World!!!");
+        callback.call();
     }
 });
 ```
