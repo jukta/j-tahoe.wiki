@@ -16,19 +16,19 @@ find latest version in maven central repository:
 
 XML block definition
 ``` xml
-<sv:root xmlns:sv="http://svsoft.net/tahoe/schema" xmlns="http://www.w3.org/1999/xhtml" 
+<th:root xmlns:th="http://jukta.com/tahoe/schema" xmlns="http://www.w3.org/1999/xhtml" 
          xmlns:lc="." namespace="test">
-    <sv:block name="SimpleBlock">
+    <th:block name="SimpleBlock">
         <div class="a">
             <span id="b">${myVar}</span>
         </div>
-    </sv:block>
-</sv:root>
+    </th:block>
+</th:root>
 ```
-save it under blocks/test.xml
+save it under blocks/test.xth in your classpath
 
 ``` java
-BlockFactory blockFactory = new RuntimeBlockFactory(new XmlBlockModelProvider("blocks"));
+BlockFactory blockFactory = new RuntimeBlockFactory(new XthBlockModelProvider());
 Attrs attrs = new Attrs().set("myVar", "hello");
 String html = blockFactory.ceate("test.SimpleBlock").body(attrs).toHtml();
 ```
