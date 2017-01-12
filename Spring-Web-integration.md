@@ -26,9 +26,7 @@ Example **dispatcher-servlet.xml**
 
 <!--<bean id="viewResolver" class="com.jukta.jtahoe.springmvc.JTahoeViewResolver"/>-->
 
-<bean id="viewResolver" class="com.jukta.jtahoe.springmvc.JTahoeRuntimeViewResolver">
-	<property name="blocksFolder" value="blocks"/>
-</bean>
+<bean id="viewResolver" class="com.jukta.jtahoe.springmvc.JTahoeRuntimeViewResolver"/>
 ...
 ```
 
@@ -52,7 +50,7 @@ public class TestController {
 </th:block>
 ```
 configurate data handler bean in spring context,
-must implement **com.jukta.jtahoe.DataHandlerProvider**
+must implement **com.jukta.jtahoe.DataHandler**
 
 ``` java
 <bean id="testDataHandler" class="test.TestDataHandler">
