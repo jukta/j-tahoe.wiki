@@ -74,3 +74,19 @@ It is possible to configure asynchronous data handling, in this case data handle
 </bean>
 ```
 
+data handler method `async` must return **true** for async running
+
+``` java
+public class TestDataHandler implements DataHandler {
+
+    @Override
+    public Attrs getData(Attrs attrs) {
+        return attrs.set("b", "hello from data handler");
+    }
+
+    @Override
+    public boolean async() {
+        return true;
+    }
+}
+```
