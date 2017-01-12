@@ -74,7 +74,7 @@ It is possible to configure asynchronous data handling, in this case data handle
 </bean>
 ```
 
-data handler method `async` must return **true** for async running
+data handler method `async()` must return **true** for async running
 
 ``` java
 public class TestDataHandler implements DataHandler {
